@@ -67,3 +67,19 @@ return { w: s.SizeWidth, h: s.SizeHeight,        // 复核尺寸（勿信 Boundi
 - 关文档别用 `Close(false)`（报参数错）→ 先 `doc.Dirty = false` 再 `doc.Close()`，避免弹保存对话框卡死桥接。
 - 附着顺序兜底：`GetObject('','CorelDRAW.Application.14')` → `new ActiveXObject(...)` → 按 `exePath` 拉起 exe 重试（见 `bridge/bridge.js`）。
 
+## Build
+
+```bash
+npm install
+```
+
+## Run
+
+```bash
+npm install
+node index.js
+```
+
+## License
+
+Released under the MIT license. See LICENSE for details.
